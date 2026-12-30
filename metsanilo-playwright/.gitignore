@@ -1,0 +1,7 @@
+# The shop's code and its build, made by `npm run shop:prepare`
+.platform/
+# Database, sign-ins and uploads of the last run
+.run/
+playwright-report/
+test-results/
+*.tsbuildinfo
