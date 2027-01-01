@@ -1,11 +1,7 @@
 # Metsänilo quality
 
-Tests for [metsanilo-platform](https://github.com/ttran1410/metsanilo-platform), an online shop for seasonal berries in Finland. The shop keeps its own unit tests and its most important integration tests. This repository tests the finished shop from the outside, like a customer or a member of staff.
+Security and performance tests for [metsanilo-platform](https://github.com/ttran1410/metsanilo-platform), an online shop for seasonal berries in Finland. There are none yet. Each tool will get its own folder here.
 
-| Folder | Tests | Status |
-|---|---|---|
-| [`metsanilo-playwright`](metsanilo-playwright/README.md) | API and browser tests with Playwright and TypeScript | First money tests |
+The API and browser tests moved to the shop's own repository, in [`e2e`](https://github.com/ttran1410/metsanilo-platform/tree/main/e2e), so they run on every change of the shop. The unit and integration tests are there too.
 
-Other tools, for example for security and performance, get their own folder next to it.
-
-All test data is invented. Every run uses a new shop with an empty database on the same computer. The tests never touch the real shop.
+All test data is invented. The tests never touch the real shop.
